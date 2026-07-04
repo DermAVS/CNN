@@ -1,0 +1,307 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-name="ABC" group-title="Broadcast",ABC
+https://raw.githubusercontent.com/CODERX24/tv/master/ABC.m3u8
+
+#EXTINF:-1 tvg-name="ABC News" group-title="News",ABC News
+https://raw.githubusercontent.com/CODERX24/tv/master/ABCNEWS.m3u8
+
+#EXTINF:-1 tvg-name="AMC" group-title="Entertainment",AMC
+https://raw.githubusercontent.com/CODERX24/tv/master/AMC.m3u8
+
+#EXTINF:-1 tvg-name="BBC America" group-title="Entertainment",BBC America
+https://raw.githubusercontent.com/CODERX24/tv/master/BBCAMERICA.m3u8
+
+#EXTINF:-1 tvg-name="BBC News" group-title="News",BBC News
+https://raw.githubusercontent.com/CODERX24/tv/master/BBCNEWS.m3u8
+
+#EXTINF:-1 tvg-name="BBC World News" group-title="News",BBC World News
+https://raw.githubusercontent.com/CODERX24/tv/master/BBCWN.m3u8
+
+#EXTINF:-1 tvg-name="BET" group-title="Entertainment",BET
+https://raw.githubusercontent.com/CODERX24/tv/master/BET.m3u8
+
+#EXTINF:-1 tvg-name="Bounce" group-title="Entertainment",Bounce
+https://raw.githubusercontent.com/CODERX24/tv/master/BOUNCE.m3u8
+
+#EXTINF:-1 tvg-name="Bravo" group-title="Entertainment",Bravo
+https://raw.githubusercontent.com/CODERX24/tv/master/BRAVO.m3u8
+
+#EXTINF:-1 tvg-name="Boomerang" group-title="Kids",Boomerang
+https://raw.githubusercontent.com/CODERX24/tv/master/Boomerang.m3u8
+
+#EXTINF:-1 tvg-name="Cartoon Network" group-title="Kids",Cartoon Network
+https://raw.githubusercontent.com/CODERX24/tv/master/CARTOONNETWORK.m3u8
+
+#EXTINF:-1 tvg-name="CBN News" group-title="News",CBN News
+https://raw.githubusercontent.com/CODERX24/tv/master/CBNNEWS.m3u8
+
+#EXTINF:-1 tvg-name="CBSN" group-title="News",CBSN
+https://raw.githubusercontent.com/CODERX24/tv/master/CBSN.m3u8
+
+#EXTINF:-1 tvg-name="CBS Sports" group-title="Sports",CBS Sports
+https://raw.githubusercontent.com/CODERX24/tv/master/CBSSPORTS.m3u8
+
+#EXTINF:-1 tvg-name="CFN" group-title="Entertainment",CFN
+https://raw.githubusercontent.com/CODERX24/tv/master/CFN.m3u8
+
+#EXTINF:-1 tvg-name="Charge" group-title="Entertainment",Charge
+https://raw.githubusercontent.com/CODERX24/tv/master/CHARGE.m3u8
+
+#EXTINF:-1 tvg-name="CN2" group-title="Entertainment",CN2
+https://raw.githubusercontent.com/CODERX24/tv/master/CN2.m3u8
+
+#EXTINF:-1 tvg-name="CNBC World" group-title="News",CNBC World
+https://raw.githubusercontent.com/CODERX24/tv/master/CNBCWORLD.m3u8
+
+#EXTINF:-1 tvg-name="CNN" group-title="News",CNN
+https://raw.githubusercontent.com/CODERX24/tv/master/CNN.m3u8
+
+#EXTINF:-1 tvg-name="Cartoon Network West" group-title="Kids",Cartoon Network West
+https://raw.githubusercontent.com/CODERX24/tv/master/CNWEST.m3u8
+
+#EXTINF:-1 tvg-name="CYC" group-title="Entertainment",CYC
+https://raw.githubusercontent.com/CODERX24/tv/master/CYC.m3u8
+
+#EXTINF:-1 tvg-name="Catholic TV" group-title="Religious",Catholic TV
+https://raw.githubusercontent.com/CODERX24/tv/master/CatholicTV.m3u8
+
+#EXTINF:-1 tvg-name="Cinemax" group-title="Movies",Cinemax
+https://raw.githubusercontent.com/CODERX24/tv/master/Cinemax.m3u8
+
+#EXTINF:-1 tvg-name="Discovery" group-title="Entertainment",Discovery
+https://raw.githubusercontent.com/CODERX24/tv/master/Discovery.m3u8
+
+#EXTINF:-1 tvg-name="Disney Channel" group-title="Kids",Disney Channel
+https://raw.githubusercontent.com/CODERX24/tv/master/DisneyChannel.m3u8
+
+#EXTINF:-1 tvg-name="ESPN" group-title="Sports",ESPN
+https://raw.githubusercontent.com/CODERX24/tv/master/ESPN.m3u8
+
+#EXTINF:-1 tvg-name="ESPN 2" group-title="Sports",ESPN 2
+https://raw.githubusercontent.com/CODERX24/tv/master/ESPN2.m3u8
+
+#EXTINF:-1 tvg-name="ESPN 2 Temp" group-title="Sports",ESPN 2 Temp
+https://raw.githubusercontent.com/CODERX24/tv/master/ESPN2TEMP.m3u8
+
+#EXTINF:-1 tvg-name="ESPN Temp" group-title="Sports",ESPN Temp
+https://raw.githubusercontent.com/CODERX24/tv/master/ESPNTEMP.m3u8
+
+#EXTINF:-1 tvg-name="EWTN" group-title="Religious",EWTN
+https://raw.githubusercontent.com/CODERX24/tv/master/EWTN.m3u8
+
+#EXTINF:-1 tvg-name="EWTN TV" group-title="Religious",EWTN TV
+https://raw.githubusercontent.com/CODERX24/tv/master/EWTNTV.m3u8
+
+#EXTINF:-1 tvg-name="FNC Twitch" group-title="News",FNC Twitch
+https://raw.githubusercontent.com/CODERX24/tv/master/FNCTWITCH.m3u8
+
+#EXTINF:-1 tvg-name="FOX" group-title="Broadcast",FOX
+https://raw.githubusercontent.com/CODERX24/tv/master/FOX.m3u8
+
+#EXTINF:-1 tvg-name="Fox Movies" group-title="Movies",Fox Movies
+https://raw.githubusercontent.com/CODERX24/tv/master/FOXMOVIES.m3u8
+
+#EXTINF:-1 tvg-name="Fox N" group-title="News",Fox N
+https://raw.githubusercontent.com/CODERX24/tv/master/FOXN.m3u8
+
+#EXTINF:-1 tvg-name="Fox New" group-title="News",Fox New
+https://raw.githubusercontent.com/CODERX24/tv/master/FOXNEW.m3u8
+
+#EXTINF:-1 tvg-name="Fox News" group-title="News",Fox News
+https://raw.githubusercontent.com/CODERX24/tv/master/FOXNEWS.m3u8
+
+#EXTINF:-1 tvg-name="Freeform" group-title="Entertainment",Freeform
+https://raw.githubusercontent.com/CODERX24/tv/master/FREEFORM.m3u8
+
+#EXTINF:-1 tvg-name="FS1" group-title="Sports",FS1
+https://raw.githubusercontent.com/CODERX24/tv/master/FS1.m3u8
+
+#EXTINF:-1 tvg-name="FS1 Temp" group-title="Sports",FS1 Temp
+https://raw.githubusercontent.com/CODERX24/tv/master/FS1TEMP.m3u8
+
+#EXTINF:-1 tvg-name="FS2" group-title="Sports",FS2
+https://raw.githubusercontent.com/CODERX24/tv/master/FS2.m3u8
+
+#EXTINF:-1 tvg-name="GSN" group-title="Entertainment",GSN
+https://raw.githubusercontent.com/CODERX24/tv/master/GSN.m3u8
+
+#EXTINF:-1 tvg-name="HBO" group-title="Movies",HBO
+https://raw.githubusercontent.com/CODERX24/tv/master/HBO.m3u8
+
+#EXTINF:-1 tvg-name="HBO 1" group-title="Movies",HBO 1
+https://raw.githubusercontent.com/CODERX24/tv/master/HBO1.m3u8
+
+#EXTINF:-1 tvg-name="HBO 2" group-title="Movies",HBO 2
+https://raw.githubusercontent.com/CODERX24/tv/master/HBO2.m3u8
+
+#EXTINF:-1 tvg-name="HBO 3" group-title="Movies",HBO 3
+https://raw.githubusercontent.com/CODERX24/tv/master/HBO3.m3u8
+
+#EXTINF:-1 tvg-name="HGTV" group-title="Lifestyle",HGTV
+https://raw.githubusercontent.com/CODERX24/tv/master/HGTV.m3u8
+
+#EXTINF:-1 tvg-name="History" group-title="Documentary",History
+https://raw.githubusercontent.com/CODERX24/tv/master/HISTORY.m3u8
+
+#EXTINF:-1 tvg-name="HLN" group-title="News",HLN
+https://raw.githubusercontent.com/CODERX24/tv/master/HLN.m3u8
+
+#EXTINF:-1 tvg-name="ID" group-title="Documentary",ID
+https://raw.githubusercontent.com/CODERX24/tv/master/ID.m3u8
+
+#EXTINF:-1 tvg-name="IFC" group-title="Entertainment",IFC
+https://raw.githubusercontent.com/CODERX24/tv/master/IFC.m3u8
+
+#EXTINF:-1 tvg-name="ION" group-title="Broadcast",ION
+https://raw.githubusercontent.com/CODERX24/tv/master/ION.m3u8
+
+#EXTINF:-1 tvg-name="MLB Network" group-title="Sports",MLB Network
+https://raw.githubusercontent.com/CODERX24/tv/master/MLBNETWORK.m3u8
+
+#EXTINF:-1 tvg-name="MSNBC" group-title="News",MSNBC
+https://raw.githubusercontent.com/CODERX24/tv/master/MSNBC.m3u8
+
+#EXTINF:-1 tvg-name="MTV Asia" group-title="Music",MTV Asia
+https://raw.githubusercontent.com/CODERX24/tv/master/MTVASIA.m3u8
+
+#EXTINF:-1 tvg-name="MeTV" group-title="Entertainment",MeTV
+https://raw.githubusercontent.com/CODERX24/tv/master/Metv.m3u8
+
+#EXTINF:-1 tvg-name="Nat Geo Wild" group-title="Documentary",Nat Geo Wild
+https://raw.githubusercontent.com/CODERX24/tv/master/NATGEOWILD.m3u8
+
+#EXTINF:-1 tvg-name="NBA TV" group-title="Sports",NBA TV
+https://raw.githubusercontent.com/CODERX24/tv/master/NBATV.m3u8
+
+#EXTINF:-1 tvg-name="NBCSN" group-title="Sports",NBCSN
+https://raw.githubusercontent.com/CODERX24/tv/master/NBCSN.m3u8
+
+#EXTINF:-1 tvg-name="Newsmax" group-title="News",Newsmax
+https://raw.githubusercontent.com/CODERX24/tv/master/NEWSMAX.m3u8
+
+#EXTINF:-1 tvg-name="NFL Network" group-title="Sports",NFL Network
+https://raw.githubusercontent.com/CODERX24/tv/master/NFLNETWORK.m3u8
+
+#EXTINF:-1 tvg-name="Nick" group-title="Kids",Nick
+https://raw.githubusercontent.com/CODERX24/tv/master/NICK.m3u8
+
+#EXTINF:-1 tvg-name="Nicktoons" group-title="Kids",Nicktoons
+https://raw.githubusercontent.com/CODERX24/tv/master/NICKTOONS.m3u8
+
+#EXTINF:-1 tvg-name="Nat Geo" group-title="Documentary",Nat Geo
+https://raw.githubusercontent.com/CODERX24/tv/master/Natgeo.m3u8
+
+#EXTINF:-1 tvg-name="OANN Encore" group-title="News",OANN Encore
+https://raw.githubusercontent.com/CODERX24/tv/master/OANNENCORE.m3u8
+
+#EXTINF:-1 tvg-name="One America" group-title="News",One America
+https://raw.githubusercontent.com/CODERX24/tv/master/OneAmerica.m3u8
+
+#EXTINF:-1 tvg-name="Positiv" group-title="Entertainment",Positiv
+https://raw.githubusercontent.com/CODERX24/tv/master/Positiv.m3u8
+
+#EXTINF:-1 tvg-name="Showtime" group-title="Movies",Showtime
+https://raw.githubusercontent.com/CODERX24/tv/master/SHOWTIME.m3u8
+
+#EXTINF:-1 tvg-name="Smile" group-title="Kids",Smile
+https://raw.githubusercontent.com/CODERX24/tv/master/SMILE.m3u8
+
+#EXTINF:-1 tvg-name="Syfy" group-title="Entertainment",Syfy
+https://raw.githubusercontent.com/CODERX24/tv/master/SYFY.m3u8
+
+#EXTINF:-1 tvg-name="Stadium" group-title="Sports",Stadium
+https://raw.githubusercontent.com/CODERX24/tv/master/Stadium.m3u8
+
+#EXTINF:-1 tvg-name="Stadium Backup" group-title="Sports",Stadium Backup
+https://raw.githubusercontent.com/CODERX24/tv/master/Stadiumbackup.m3u8
+
+#EXTINF:-1 tvg-name="TBN" group-title="Religious",TBN
+https://raw.githubusercontent.com/CODERX24/tv/master/TBN.m3u8
+
+#EXTINF:-1 tvg-name="TBS" group-title="Entertainment",TBS
+https://raw.githubusercontent.com/CODERX24/tv/master/TBS.m3u8
+
+#EXTINF:-1 tvg-name="TCM" group-title="Movies",TCM
+https://raw.githubusercontent.com/CODERX24/tv/master/TCM.m3u8
+
+#EXTINF:-1 tvg-name="TCT Kids" group-title="Kids",TCT Kids
+https://raw.githubusercontent.com/CODERX24/tv/master/TCTKIDS.m3u8
+
+#EXTINF:-1 tvg-name="Tennis 1" group-title="Sports",Tennis 1
+https://raw.githubusercontent.com/CODERX24/tv/master/TENNIS1.m3u8
+
+#EXTINF:-1 tvg-name="Tennis Channel" group-title="Sports",Tennis Channel
+https://raw.githubusercontent.com/CODERX24/tv/master/TENNISCHANNEL.m3u8
+
+#EXTINF:-1 tvg-name="TLC" group-title="Lifestyle",TLC
+https://raw.githubusercontent.com/CODERX24/tv/master/TLC.m3u8
+
+#EXTINF:-1 tvg-name="TNT" group-title="Entertainment",TNT
+https://raw.githubusercontent.com/CODERX24/tv/master/TNT.m3u8
+
+#EXTINF:-1 tvg-name="Travel Channel" group-title="Lifestyle",Travel Channel
+https://raw.githubusercontent.com/CODERX24/tv/master/TRAVEL.m3u8
+
+#EXTINF:-1 tvg-name="TruTV" group-title="Entertainment",TruTV
+https://raw.githubusercontent.com/CODERX24/tv/master/TRUTV.m3u8
+
+#EXTINF:-1 tvg-name="Weather Channel" group-title="Weather",Weather Channel
+https://raw.githubusercontent.com/CODERX24/tv/master/TWC.m3u8
+
+#EXTINF:-1 tvg-name="Golf Channel" group-title="Sports",Golf Channel
+https://raw.githubusercontent.com/CODERX24/tv/master/TheGolfChannel.m3u8
+
+#EXTINF:-1 tvg-name="The Tennis Channel" group-title="Sports",The Tennis Channel
+https://raw.githubusercontent.com/CODERX24/tv/master/TheTennisChannel.m3u8
+
+#EXTINF:-1 tvg-name="USA Network" group-title="Entertainment",USA Network
+https://raw.githubusercontent.com/CODERX24/tv/master/USANETWORK.m3u8
+
+#EXTINF:-1 tvg-name="Univision" group-title="Spanish",Univision
+https://raw.githubusercontent.com/CODERX24/tv/master/Univision.m3u8
+
+#EXTINF:-1 tvg-name="VH1" group-title="Music",VH1
+https://raw.githubusercontent.com/CODERX24/tv/master/VH1.m3u8
+
+#EXTINF:-1 tvg-name="WAGA" group-title="Local",WAGA
+https://raw.githubusercontent.com/CODERX24/tv/master/WAGA.m3u8
+
+#EXTINF:-1 tvg-name="WAGA 2" group-title="Local",WAGA 2
+https://raw.githubusercontent.com/CODERX24/tv/master/WAGA2.m3u8
+
+#EXTINF:-1 tvg-name="WOFL" group-title="Local",WOFL
+https://raw.githubusercontent.com/CODERX24/tv/master/WOFL.m3u8
+
+#EXTINF:-1 tvg-name="WOIO" group-title="Local",WOIO
+https://raw.githubusercontent.com/CODERX24/tv/master/WOIO.m3u8
+
+#EXTINF:-1 tvg-name="WWE Network" group-title="Sports",WWE Network
+https://raw.githubusercontent.com/CODERX24/tv/master/WWENETWORK.m3u8
+
+#EXTINF:-1 tvg-name="Antenna TV" group-title="Entertainment",Antenna TV
+https://raw.githubusercontent.com/CODERX24/tv/master/antennatv.m3u8
+
+#EXTINF:-1 tvg-name="CBS" group-title="Broadcast",CBS
+https://raw.githubusercontent.com/CODERX24/tv/master/cbs.m3u8
+
+#EXTINF:-1 tvg-name="ESPN Lowercase" group-title="Sports",ESPN Lowercase
+https://raw.githubusercontent.com/CODERX24/tv/master/espn.m3u8
+
+#EXTINF:-1 tvg-name="Food Network" group-title="Lifestyle",Food Network
+https://raw.githubusercontent.com/CODERX24/tv/master/foodnetwork.m3u8
+
+#EXTINF:-1 tvg-name="GetTV" group-title="Entertainment",GetTV
+https://raw.githubusercontent.com/CODERX24/tv/master/gettv.m3u8
+
+#EXTINF:-1 tvg-name="NBC10" group-title="Local",NBC10
+https://raw.githubusercontent.com/CODERX24/tv/master/nbc10.m3u8
+
+#EXTINF:-1 tvg-name="NetTV" group-title="Entertainment",NetTV
+https://raw.githubusercontent.com/CODERX24/tv/master/nettv.m3u8
+
+#EXTINF:-1 tvg-name="PBS Kids" group-title="Kids",PBS Kids
+https://raw.githubusercontent.com/CODERX24/tv/master/pbskids.m3u8
+
+#EXTINF:-1 tvg-name="Pop" group-title="Entertainment",Pop
+https://raw.githubusercontent.com/CODERX24/tv/master/pop.m3u8
